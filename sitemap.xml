@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://pillenpopper.com/</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://pillenpopper.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pillenpopper.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pillenpopper.com/"/>
-  </url>
-  <url>
-    <loc>https://pillenpopper.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://pillenpopper.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pillenpopper.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pillenpopper.com/"/>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://pillenpopper.com/</loc></url>
+  <url><loc>https://pillenpopper.com/gids/</loc></url>
+  <url><loc>https://pillenpopper.com/gids/pillen-uit-strip-drukken/</loc></url>
+  <url><loc>https://pillenpopper.com/gids/pillensplitter-of-pillensnijder/</loc></url>
+  <url><loc>https://pillenpopper.com/gids/rik-van-wieren-pillenpopper/</loc></url>
+  <url><loc>https://pillenpopper.com/en/</loc></url>
+  <url><loc>https://pillenpopper.com/en/guides/</loc></url>
+  <url><loc>https://pillenpopper.com/en/guides/remove-pills-from-blister-packs/</loc></url>
+  <url><loc>https://pillenpopper.com/en/guides/can-i-use-a-pill-splitter/</loc></url>
+  <url><loc>https://pillenpopper.com/en/guides/rik-van-wieren-pillenpopper/</loc></url>
 </urlset>
