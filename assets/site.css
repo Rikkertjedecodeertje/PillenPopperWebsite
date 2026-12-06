@@ -90,6 +90,7 @@ figcaption { font-size:1rem; line-height:1.4; color:var(--secondary); }
 .logo-window { overflow:hidden; padding-block:.4rem; }
 .logo-band { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-around; gap:.35rem 1rem; }
 .logo-band li { width:7.7rem; height:3.2rem; display:grid; place-items:center; }
+.logo-band li.logo-wide { width:10.5rem; }
 .logo-band img { max-width:100%; max-height:2.1rem; object-fit:contain; }
 .moving .logo-track { width:max-content; display:flex; animation:logos 46s linear infinite; }
 .moving .logo-band { flex-wrap:nowrap; gap:2.75rem; padding-right:2.75rem; }
@@ -135,7 +136,6 @@ figcaption { font-size:1rem; line-height:1.4; color:var(--secondary); }
 .media-list li { padding:.75rem 0; border-top:1px solid var(--line); }
 .media-source { display:block; font-size:1rem; font-weight:700; }
 .media-list a { display:inline-flex; align-items:center; min-height:2.75rem; }
-.featured-press { grid-template-columns:repeat(3,minmax(0,1fr)); }
 .other-press summary,.faq summary { cursor:pointer; font-weight:650; padding:.85rem .1rem; min-height:3rem; }
 summary::marker { color:var(--purple); }
 .faq,.guide-section { align-items:start; }
