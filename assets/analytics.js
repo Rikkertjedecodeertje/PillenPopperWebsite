@@ -41,7 +41,7 @@
     window.dataLayer ||= [];
     function gtag() { window.dataLayer.push(arguments); }
     gtag("consent", "default", {
-      analytics_storage: "denied", ad_storage: "denied",
+      ad_storage: "denied",
       ad_user_data: "denied", ad_personalization: "denied",
     });
     gtag("set", "ads_data_redaction", true);
@@ -64,7 +64,8 @@
     const off = optedOut();
     window[disabledFlag] = off;
     settings.textContent = words[Number(off)];
-    if (!off) sendPageView();
+    if (off) expireOldCookies();
+    else sendPageView();
   }
 
   settings.type = "button";
@@ -79,13 +80,16 @@
     } catch {
       sessionPreference = off;
     }
-    if (off) expireOldCookies();
     sync();
   });
-  footer?.appendChild(settings);
+  if (footer) {
+    const policy = document.createElement("a");
+    policy.href = "https://coresolutionsglobal.com/" + (isEnglish ? "" : "nl/") + "cookie-policy/#website-analytics";
+    policy.textContent = isEnglish ? "Cookie Policy" : "Cookiebeleid";
+    footer.append(settings, policy);
+  }
   window.addEventListener("storage", (event) => {
     if (event.key === preference || event.key === null) sync();
   });
-  expireOldCookies();
   sync();
 })();
