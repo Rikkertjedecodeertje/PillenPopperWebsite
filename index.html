@@ -192,5 +192,21 @@
   </main>
 
   <footer><div class="wrap footer-inner"><span>PillenPopper · Core Solutions</span><a href="/gids/">Gids</a><a href="mailto:contact@coresolutionsglobal.com">Contact</a><a href="https://coresolutionsglobal.com/nl/privacy-policy/">Privacybeleid</a><a href="/en/" lang="en">English</a></div></footer>
+<script>
+  (() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("utm_source") !== "spierziekten_nederland" ||
+        params.get("utm_medium") !== "print" ||
+        params.get("utm_campaign") !== "wachtlijst" ||
+        params.get("utm_content") !== "helpdesk_hulpmiddelen_flyer") return;
+    document.querySelectorAll("form.signup").forEach((form) => {
+      const field = document.createElement("input");
+      field.type = "hidden";
+      field.name = "entry.1247732198";
+      field.value = "pp_flyer_01";
+      form.appendChild(field);
+    });
+  })();
+</script>
 <script defer src="/assets/video.js"></script><script defer src="/assets/logos.js"></script></body>
 </html>
