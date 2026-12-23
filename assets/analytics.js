@@ -93,3 +93,9 @@
   });
   sync();
 })();
+
+(() => {
+  const attribution = document.createElement("script");
+  attribution.src = "/assets/waitlist-attribution.js?v=1";
+  document.head.appendChild(attribution);
+})();
