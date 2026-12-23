@@ -205,3 +205,11 @@ footer { background:var(--white); border-top:1px solid var(--line); }
   .media-list { grid-template-columns:1fr; }
   .guide-list li img { width:4.6rem; height:4.2rem; }
 }
+
+.analytics-settings{align-self:center;background:none;border:0;color:var(--plum);cursor:pointer;font:inherit;min-height:2.75rem;text-decoration:underline;text-underline-offset:.2em}
+.analytics-choice{background:var(--white);border:1px solid var(--line);border-radius:.7rem;bottom:1rem;box-shadow:0 .4rem 1.5rem #271f2d22;color:var(--ink);font-size:.95rem;line-height:1.45;max-height:calc(100vh - 2rem);max-width:29rem;overflow:auto;padding:1rem;position:fixed;right:1rem;width:calc(100% - 2rem);z-index:5}
+.analytics-choice h2{font-size:1.2rem;margin-bottom:.3rem}
+.analytics-choice p+p{margin-top:.45rem}
+.analytics-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}
+.analytics-actions button{background:var(--white);border:1px solid var(--plum);border-radius:.45rem;color:var(--plum);cursor:pointer;font:inherit;font-weight:650;min-height:2.75rem;padding:.35rem .65rem}
+.analytics-actions button:hover,.analytics-actions button:focus-visible{background:var(--lavender)}
